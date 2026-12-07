@@ -5,7 +5,7 @@ Senior Capstone Project
 Team Members: Gideon Scholz, James Mwaura, Shayla Mumford, Dat Thai, Samuel Vick
 
 This project is designed a mobile refrigerator that is powered by run-of-the-river hydropower. We are aiming for 10~100W of power generation.
-Currently the generator-waterwheel system we have tested produces a max power of 1.6W, so designing the generation system is our next priority.
+Currently the generator-waterwheel system we have tested produces a max power of 1.6W, so designing a better generation system is our next priority.
 
 Model waterwheel built to test out generators:
 <img width="1447" height="1547" alt="waterwheel" src="https://github.com/user-attachments/assets/c2085c20-45a4-44c3-9d31-867d52e234bb" />
