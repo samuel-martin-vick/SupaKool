@@ -4,7 +4,7 @@ Senior Capstone Project
 
 Team Members: Gideon Scholz, James Mwaura, Shayla Mumford, Dat Thai, Samuel Vick
 
-This project is designed a mobile refrigerator that is powered by run-of-the-river hydropower. We are aiming for 10~100W of power generation.
+This project is a mobile refrigerator that is powered by run-of-the-river hydropower. We are aiming for 10~100W of power generation.
 Currently the generator-waterwheel system we have tested produces a max power of 1.6W, so designing a better generation system is our next priority.
 
 Model waterwheel built to test out generators:
